@@ -1,0 +1,5 @@
+[
+  { "userId": 1, "publishedCount": 1, "totalCount": 2 },
+  { "userId": 2, "publishedCount": 2, "totalCount": 2 },
+  { "userId": 3, "publishedCount": 0, "totalCount": 1 }
+]

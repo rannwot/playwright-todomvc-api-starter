@@ -1,0 +1,7 @@
+[
+  { "id": 1, "expectedStatus": 200 },
+  { "id": 2, "expectedStatus": 200 },
+  { "id": 10, "expectedStatus": 200 },
+  { "id": 101, "expectedStatus": 404 },
+  { "id": 999999, "expectedStatus": 404 }
+]
