@@ -93,7 +93,6 @@ GitHub Actions workflow: `.github/workflows/playwright.yml`.
 
 Origin CI is different: Origin reads `origin.ci.ts`, not GitHub Actions YAML. Details are in [docs/ci.md](docs/ci.md).
 
-GitHub Actions will not run until this code is on a GitHub repository. On Origin, checks come from `origin.ci.ts` after a push or pull request.
 
 ## Scope
 
